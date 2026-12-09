@@ -24,7 +24,7 @@ Elle comprend un serveur Windows, un serveur Linux et un poste client Windows.
 | Hôte Hyper-V | 192.168.20.254 | Passerelle NAT |
 | SRV-DC01 | 192.168.20.10 | AD DS, DNS, DHCP |
 | SRV-LNX01 | 192.168.20.20 | SSH, Samba |
-| CLIENT01 | À vérifier | Poste client Windows |
+| CLIENT01 | 192.168.20.100 | Poste client Windows |
 
 ## 4. Domaine Active Directory
 
@@ -50,5 +50,19 @@ Elle comprend un serveur Windows, un serveur Linux et un poste client Windows.
 
 ## 7. Schéma logique
 
-Schéma de l'infrastructure à intégrer.
+
+## 7. Schéma logique de l'infrastructure
+
+![Architecture réseau NOVA](./NOVA-Architecture-Reseau.png)
+
+Le schéma représente la topologie logique de l'infrastructure,
+les équipements virtualisés, le plan d'adressage IP et les
+principaux services déployés.
+
+Diagramme réalisé avec Draw.io.
+
+[Consulter le fichier source modifiable](./NOVA-Architecture-Reseau.drawio)
+
+*Documentation établie à partir des notes de configuration du laboratoire. Les paramètres restent à confirmer lors d'une prochaine vérification sur les machines virtuelles.*
+
 
