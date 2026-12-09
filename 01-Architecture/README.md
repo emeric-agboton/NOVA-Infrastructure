@@ -48,12 +48,10 @@ Elle comprend un serveur Windows, un serveur Linux et un poste client Windows.
 - Assurer l'interopérabilité entre Windows et Linux.
 - Simuler et résoudre des incidents techniques.
 
-## 7. Schéma logique
-
 
 ## 7. Schéma logique de l'infrastructure
 
-![Architecture réseau NOVA](./NOVA-Architecture-Reseau.png)
+![Architecture réseau NOVA](../NOVA-Architecture-Reseau.png)
 
 Le schéma représente la topologie logique de l'infrastructure,
 les équipements virtualisés, le plan d'adressage IP et les
