@@ -1,6 +1,68 @@
 
 # Automatisation PowerShell – Projet NOVA
 
+## Sommaire de la documentation technique
+
+| Documentation | Contenu |
+|---|---|
+| [01 - Importation CSV](./01-Import-CSV.md) | Importation et traitement des données |
+| [02 - Création des utilisateurs AD](./02-Creation-Utilisateurs-AD.md) | Création des comptes et affectation aux groupes |
+| [03 - Gestion des erreurs et logs](./03-Gestion-Erreurs-Logs.md) | Exceptions et journalisation |
+
+## Code source
+
+| Fichier | Description |
+|---|---|
+| [Script PowerShell](./Scripts/Creation-Utilisateurs-AD.ps1) | Automatisation de la création des comptes AD |
+| [Fichier CSV](./Scripts/utilisateurs.csv) | Jeu de données utilisateurs fictives |
+
+## Instructions d'utilisation
+
+### Prérequis
+
+- Windows PowerShell.
+- Module ActiveDirectory installé.
+- Domaine nova.local accessible.
+- Unités d'organisation et groupes existants.
+- Autorisations d'administration adaptées.
+
+### Exécution
+
+Télécharger le script PowerShell et le fichier CSV
+dans un même dossier.
+
+Ouvrir PowerShell dans ce dossier.
+
+Exécuter la commande suivante :
+
+```powershell
+.\Creation-Utilisateurs-AD.ps1
+```
+
+Saisir les mots de passe initiaux lorsque
+le script le demande.
+
+Consulter le bilan du traitement ainsi que
+le fichier creation-utilisateurs.log.
+
+### Vérification
+
+```powershell
+Get-ADUser -Identity npetit
+Get-ADGroupMember -Identity GG_Commercial
+```
+
+### Avertissement
+
+Ce script est destiné à un environnement de laboratoire.
+
+Son exécution modifie Active Directory.
+
+La version adaptée pour GitHub doit encore être
+validée en laboratoire avant toute utilisation réelle.
+
+---
+
 ## 1. Contexte du projet
 
 Dans le cadre de mon laboratoire personnel NOVA,
