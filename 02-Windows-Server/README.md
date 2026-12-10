@@ -110,3 +110,19 @@ Vérification des accès aux ressources en fonction du service d'appartenance de
 Documentation réalisée à partir de mes notes de travaux pratiques.
 
 Les captures d'écran et les procédures détaillées seront ajoutées progressivement.
+
+
+## Sommaire de la documentation technique
+
+| Documentation | Contenu |
+|---|---|
+| [01 - Active Directory](./01-Active-Directory.md) | Domaine, OU, utilisateurs et groupes |
+| [02 - DNS et DHCP](./02-DNS-DHCP.md) | Résolution des noms et adressage automatique |
+| [03 - Stratégies de groupe](./03-GPO.md) | Restrictions, sécurité et mappage réseau |
+| [04 - AGDLP et partages réseau](./04-AGDLP-Partages.md) | Gestion des permissions et des ressources |
+| [05 - Intégration du poste client](./05-Integration-Client.md) | Intégration au domaine et diagnostic |
+
+[Retour à la présentation générale du projet NOVA](../README.md)
+
+---
+
