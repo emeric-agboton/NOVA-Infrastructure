@@ -1,0 +1,20 @@
+
+# Journaux d'execution
+*.log
+
+# Fichiers temporaires
+*.tmp
+*.bak
+
+# Fichiers de configuration sensibles
+.env
+.env.*
+secrets.json
+credentials.xml
+
+# Fichiers temporaires Windows
+Thumbs.db
+Desktop.ini
+
+# Donnees utilisateurs reelles
+utilisateurs-reels.csv
