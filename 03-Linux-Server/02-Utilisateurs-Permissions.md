@@ -146,6 +146,22 @@ En cas de refus d'accès :
 6. Corriger les droits si nécessaire.
 7. Tester de nouveau avec le compte concerné.
 
+### Illustration de la gestion des accès
+
+```mermaid
+flowchart TD
+    A["Alice"] --> G["Groupe commercial"]
+    G -->|Accès autorisé| D["/srv/commercial"]
+    B["Bob - Hors du groupe"] -.->|Accès refusé| D
+    D --> P["Propriétaire : root:commercial"]
+    D --> M["Permissions : 770"]
+
+    style A fill:#d4edda,color:#155724
+    style G fill:#d4edda,color:#155724
+    style B fill:#f8d7da,color:#721c24
+```
+
+
 ## 9. Compétences mobilisées
 
 - Administration des comptes utilisateurs Linux.
