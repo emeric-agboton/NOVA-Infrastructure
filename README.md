@@ -43,20 +43,22 @@ Ce projet s'inscrit dans une démarche de consolidation de mes compétences de T
 - Configuration réseau des machines virtuelles
 - Administration d'un serveur Ubuntu
 - Configuration du service SSH
-- Mise en place d'un serveur de fichiers Samba
+- Mise en place d'un serveur de fichiers Samba et validation Windows-Linux
+- Diagnostic et correction d'un défaut de cloisonnement NTFS sur quatre services
+- Maintenance préventive Linux : simulation APT, checkpoint Hyper-V, mise à jour du noyau, redémarrage et validation des services
 
 ## Documentation technique
 
-- 01 - Architecture de l'infrastructure
-- 02 - Administration Windows Server
-- 03 - Administration Linux
-- 04 - Automatisation PowerShell
-- 05 - Diagnostic et résolution d'incidents
-- 06 - Captures et preuves de réalisation
+- [01 - Architecture de l'infrastructure](01-Architecture/README.md)
+- [02 - Administration Windows Server](02-Windows-Server/README.md)
+- [03 - Administration Linux](03-Linux-Server/README.md)
+- [04 - Automatisation PowerShell](04-Automatisation/README.md)
+- [05 - Diagnostic et résolution d'incidents](05-Depannage/README.md)
+- [06 - Captures et preuves de réalisation](06-Captures/README.md)
 
 ## État du projet
 
-Projet évolutif, actuellement en cours d'enrichissement.
+Projet évolutif. Les validations AGDLP, Samba et maintenance Linux des 14–15 décembre 2026 sont documentées ; les captures correspondantes restent à publier.
 
 ## Auteur
 
