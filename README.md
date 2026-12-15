@@ -58,7 +58,7 @@ Ce projet s'inscrit dans une démarche de consolidation de mes compétences de T
 
 ## État du projet
 
-Projet évolutif. Les validations AGDLP, Samba et maintenance Linux des 14–15 décembre 2026 sont documentées ; les captures correspondantes restent à publier.
+Projet évolutif. Les validations AGDLP, Samba et maintenance Linux des 14–15 décembre 2026 sont documentées ; 47 captures représentatives sont disponibles dans [l'index des preuves](06-Captures/Index-Preuves.md).
 
 ## Auteur
 
