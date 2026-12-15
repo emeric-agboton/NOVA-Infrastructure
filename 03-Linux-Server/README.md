@@ -97,7 +97,6 @@ et résolution du problème lié à l'activation par systemd socket.
 Documentation établie à partir de mes travaux pratiques
 et de mes notes d'entraînement.
 
-Les procédures détaillées et les captures d'écran
-seront progressivement intégrées.
+Les procédures détaillées et les [preuves Linux](../06-Captures/Index-Preuves.md#03-linux-server) et [MCO](../06-Captures/Index-Preuves.md#06-maintenance-mco) sont disponibles.
 
 [Retour à la présentation générale du projet NOVA](../README.md)
