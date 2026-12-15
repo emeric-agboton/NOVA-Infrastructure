@@ -24,7 +24,7 @@ Elle comprend un serveur Windows, un serveur Linux et un poste client Windows.
 | Hôte Hyper-V | 192.168.20.254 | Passerelle NAT |
 | SRV-DC01 | 192.168.20.10 | AD DS, DNS, DHCP |
 | SRV-LNX01 | 192.168.20.20 | SSH, Samba |
-| CLIENT01 | 192.168.20.100 | Poste client Windows |
+| CLIENT01 (VM CLIENT 01, nom Windows CLIENT) | 192.168.20.100 (DHCP, observée) | Poste client Windows |
 
 ## 4. Domaine Active Directory
 
@@ -59,8 +59,10 @@ principaux services déployés.
 
 Diagramme réalisé avec Draw.io.
 
-[Consulter le fichier source modifiable](./NOVA-Architecture-Reseau.drawio)
+[Consulter le fichier source modifiable](../NOVA-Architecture-Reseau.drawio)
 
-*Documentation établie à partir des notes de configuration du laboratoire. Les paramètres restent à confirmer lors d'une prochaine vérification sur les machines virtuelles.*
+### Vérification du 14 décembre 2026
+
+Les trois VM et l'adaptateur de l'hôte `natexo` sont configurés en mode Access, VLAN 2. Un autre adaptateur hôte, distinct de `natexo`, est affiché Untagged. L'adresse du client est attribuée par DHCP et peut évoluer. Les preuves sont recensées dans [l'index des captures](../06-Captures/README.md).
 
 
