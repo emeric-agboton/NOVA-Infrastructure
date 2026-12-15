@@ -229,6 +229,6 @@ et de mes notes d'entraînement.
 
 Les ressources ont été contrôlées avant la maintenance du 15 décembre 2026.
 
-Les captures d'écran seront ajoutées progressivement.
+[Preuves de maintenance du 15 décembre](../06-Captures/Index-Preuves.md#06-maintenance-mco).
 
 [Retour à la documentation Linux](./README.md)
