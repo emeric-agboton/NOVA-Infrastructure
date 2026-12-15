@@ -103,5 +103,4 @@ Lorsqu'une GPO ne s'applique pas :
 Documentation établie à partir de mes travaux pratiques
 et de mes notes d'entraînement.
 
-Les captures d'écran et les paramètres détaillés
-seront ajoutés ultérieurement.
+Le 14 décembre 2026, `gpresult /r /scope user` pour NOVA\sdiallo a confirmé l'application de GPO_Blocage_Panneau_Config et GPO_Lecteur_Commercial depuis SRV-DC01. La commande `control` a été refusée et le lecteur Commercial (S:) est apparu dans l'Explorateur. La stratégie locale vide n'a pas été appliquée, ce qui ne constitue pas un échec des GPO du domaine. Le paramètre relatif au compte invité reste à vérifier. Voir [l'index des captures](../06-Captures/README.md).
