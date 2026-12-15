@@ -108,12 +108,7 @@ Depuis les propriétés du dossier :
 
 ## 8. Cause identifiée
 
-Le problème était lié à l'héritage des permissions
-NTFS depuis les dossiers parents.
-
-Certaines autorisations héritées ne correspondaient
-pas aux restrictions souhaitées pour les ressources
-de chaque service.
+Le dossier parent contenait des autorisations héritées pour BUILTIN\\Utilisateurs. Sur les quatre dossiers de service, les entrées équivalentes étaient explicites (absence du marqueur (I) dans icacls), avec des droits RX et de création. Elles permettaient notamment à Sarah de lister les quatre partages avant correction. Le contrôle total SMB accordé aux utilisateurs authentifiés laissait les ACL NTFS déterminer les restrictions effectives.
 
 L'héritage devait donc être maîtrisé afin de respecter
 la politique d'accès définie dans le laboratoire.
@@ -152,9 +147,22 @@ La démarche de correction repose sur :
 - L'attribution des droits aux groupes locaux de domaine.
 - La vérification des accès avec les comptes utilisateurs.
 
-La configuration exacte des entrées de contrôle
-d'accès devra être confirmée lors de la prochaine
-session de laboratoire.
+Le 14 décembre 2026, sauvegarde préalable des DACL (5 objets, 0 échec) :
+
+```powershell
+icacls "C:\Partages" /save "C:\Sauvegardes\Permissions-NTFS-Avant-Correction.txt" /T
+```
+
+Correction pilote sur RH, puis extension le 15 décembre à Direction, Informatique et Commercial :
+
+```powershell
+icacls "C:\Partages\RH" /remove:g "*S-1-5-32-545"
+icacls "C:\Partages\Direction" /remove:g "*S-1-5-32-545"
+icacls "C:\Partages\Informatique" /remove:g "*S-1-5-32-545"
+icacls "C:\Partages\Commercial" /remove:g "*S-1-5-32-545"
+```
+
+Le SID désigne BUILTIN\\Utilisateurs, indépendamment de la langue. Les quatre commandes ont réussi. Les ACL finales ont été vérifiées avec icacls : groupe DL correspondant (M), Administrateurs et Système (F), Créateur propriétaire (OI)(CI)(IO)(F). Aucun test de restauration de la sauvegarde n'a été réalisé.
 
 ## 11. Exemple de configuration AGDLP
 
@@ -216,32 +224,32 @@ aux groupes et des entrées de contrôle d'accès.
 La configuration de l'héritage a été corrigée
 afin de respecter la logique de gestion des accès.
 
-Les tests suivants devront être documentés
-lors de la prochaine session de laboratoire :
+Tests du 14–15 décembre 2026 :
 
-| Test | Résultat attendu |
-|---|---|
-| Accès d'un utilisateur Commercial | Autorisé |
-| Création d'un fichier par un utilisateur autorisé | Réussie |
-| Modification d'un fichier | Autorisée |
-| Suppression d'un fichier | Autorisée |
-| Accès d'un utilisateur sans autorisation | Refusé |
-| Accès administratif | Conservé |
-| Mappage du lecteur réseau par GPO | Fonctionnel |
+| Compte | Commercial | RH | Direction | Informatique |
+|---|---|---|---|---|
+| Sarah Diallo | Autorisé | Refusé | Refusé | Refusé |
+| Julie Robert | Refusé | Autorisé | Refusé | Refusé |
+| Claire Martin | Refusé | Refusé | Autorisé | Refusé |
+| Lucas Bernard | Refusé | Refusé | Refusé | Autorisé |
+
+Les quatre comptes ont réalisé avec succès la création, la lecture, la modification et la suppression de leur fichier de test. Test-Path a renvoyé False après suppression. Sarah a utilisé le lecteur S:. Les ACL administratives sont conservées ; un test fonctionnel administratif distinct n'est pas documenté.
+
+La vérification du listage a été automatisée avec Get-ChildItem -ErrorAction Stop et try/catch. Les refus d'accès ont été distingués des autres erreurs.
 
 ## 15. Commandes complémentaires de diagnostic
 
 Affichage des permissions NTFS :
 
 ```cmd
-icacls "C:\Commercial"
+icacls "C:\Partages\Commercial"
 ```
 
 Affichage des listes de contrôle d'accès
 avec PowerShell :
 
 ```powershell
-Get-Acl -Path "C:\Commercial" |
+Get-Acl -Path "C:\Partages\Commercial" |
     Format-List
 ```
 
@@ -254,8 +262,7 @@ Get-SmbShareAccess -Name "Commercial"
 Ces commandes constituent des outils complémentaires
 de diagnostic.
 
-Les chemins et noms de partage sont illustratifs
-et doivent être adaptés à la configuration réelle.
+Les chemins correspondent au laboratoire NOVA.
 
 ## 16. Mesures préventives proposées
 
@@ -300,10 +307,7 @@ un environnement professionnel.
 
 ## 19. Preuves techniques
 
-Les captures des paramètres de sécurité avancés,
-des permissions NTFS et des tests d'accès
-seront ajoutées lorsque le laboratoire
-sera de nouveau accessible.
+Les preuves ont été collectées les 14 et 15 décembre 2026. Leur publication reste à effectuer.
 
 ## Documentation associée
 
