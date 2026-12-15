@@ -269,10 +269,7 @@ constitue une étape essentielle du diagnostic.
 
 ## 17. Preuves techniques
 
-Les captures du fichier de configuration,
-du socket SSH, des ports en écoute et
-de la connexion distante seront ajoutées
-après vérification du laboratoire.
+Les [preuves Linux](../06-Captures/Index-Preuves.md#03-linux-server) et [MCO](../06-Captures/Index-Preuves.md#06-maintenance-mco) confirment le service et le port d'écoute après correction. Elles ne constituent pas des captures de l'incident initial de novembre.
 
 ## Documentation associée
 
