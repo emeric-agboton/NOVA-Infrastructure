@@ -307,7 +307,7 @@ un environnement professionnel.
 
 ## 19. Preuves techniques
 
-Les preuves ont été collectées les 14 et 15 décembre 2026. Leur publication reste à effectuer.
+Les preuves ont été collectées les 14 et 15 décembre 2026. Consulter [les preuves du diagnostic NTFS](../06-Captures/Index-Preuves.md#05-depannage).
 
 ## Documentation associée
 
