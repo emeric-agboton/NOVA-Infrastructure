@@ -1,16 +1,17 @@
 # Captures et preuves techniques
 
-Les captures ont été réalisées dans le laboratoire NOVA. Leur transfert reste à effectuer.
+Une sélection de 47 captures sur les 110 collectées a été préparée : les preuves représentatives sont privilégiées, les autres restent dans l'archive originale. Les noms sont normalisés ; le contenu des PNG est conservé.
 
-| Dossier prévu | Preuves à classer |
-|---|---|
-| 01-Architecture | Hyper-V, NAT, VLAN, adressage |
-| 02-Windows-Server | AD, DNS, DHCP, GPO, groupes, partages, tests AGDLP |
-| 03-Linux-Server | Netplan, DNS, NTP, SSH, permissions Unix, Samba, interopérabilité |
-| 04-Automatisation | Exécution des scripts et résultats |
-| 05-Depannage | Diagnostic NTFS, sauvegarde des DACL, correction, tests avant/après |
-| 06-Maintenance-MCO | Contrôles préalables, checkpoint, mise à jour, redémarrage, tests des services et réseau, suppression du checkpoint |
+| Dossier | Captures sélectionnées | Contenu |
+|---|---:|---|
+| 01-Architecture | 4 | NAT, passerelle, VLAN, commutateur |
+| 02-Windows-Server | 10 | Services, DHCP, canal sécurisé, Kerberos, GPO, groupes |
+| 03-Linux-Server | 10 | Netplan, SSH, permissions Unix, Samba, interopérabilité |
+| 05-Depannage | 16 | NTP/AD, DACL avant et après correction, tests des quatre services |
+| 06-Maintenance-MCO | 7 | Simulation APT, checkpoint, redémarrage, services, réseau, clôture |
 
-Les sous-dossiers seront créés au moment du dépôt des images. Ne pas publier de mots de passe, de secrets ou de données personnelles réelles. Un checkpoint ne remplace pas une sauvegarde indépendante.
+Le fichier Index-Preuves.md fourni avec la sélection relie les captures à leur contenu. Les 47 PNG et cet index restent à transférer sur cette branche. Aucune capture n'est présentée comme déjà publiée. La version GitHub du script PowerShell reste à tester ; les preuves d'appartenance aux groupes AD ne prouvent pas son exécution.
+
+Ne pas publier de mots de passe, de secrets ou de données personnelles réelles. Un checkpoint ne remplace pas une sauvegarde indépendante.
 
 [Retour au projet](../README.md)
