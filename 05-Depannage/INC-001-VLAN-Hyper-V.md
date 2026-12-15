@@ -219,9 +219,7 @@ une méthode efficace de recherche d'incidents.
 
 ## 16. Preuves techniques
 
-Les captures d'écran de la configuration VLAN
-et des tests de connectivité seront ajoutées
-lorsque le laboratoire sera de nouveau accessible.
+La configuration VLAN actuelle est illustrée dans les [preuves d'architecture](../06-Captures/Index-Preuves.md#01-architecture). Les tests réseau après maintenance figurent dans les [preuves MCO](../06-Captures/Index-Preuves.md#06-maintenance-mco). Ces captures de décembre confirment l'état après correction, et non l'incident initial de novembre.
 
 ## Documentation associée
 
