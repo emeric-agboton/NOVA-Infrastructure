@@ -285,6 +285,6 @@ sudo journalctl -u smbd -n 20
 Documentation établie à partir de mes travaux pratiques
 et de mes notes d'entraînement.
 
-Les captures des validations du 15 décembre restent à publier.
+[Preuves Samba et interopérabilité](../06-Captures/Index-Preuves.md#03-linux-server).
 
 [Retour à la documentation Linux](./README.md)
