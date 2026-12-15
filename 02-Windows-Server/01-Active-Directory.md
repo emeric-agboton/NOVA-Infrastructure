@@ -55,6 +55,11 @@ Active Directory et l'application des stratégies de groupe.
 | Lucas Bernard | lbernard | Informatique |
 | Sarah Diallo | sdiallo | Commercial |
 | Julie Robert | jrobert | RH |
+| Thomas Leroy | tleroy | Commercial |
+| Nina Petit | npetit | Commercial |
+| Hugo Leroy | hleroy | RH |
+| Paul Durand | pdurand | Direction |
+| Emma Moreau | emoreau | Informatique |
 
 ## 6. Création des groupes globaux de sécurité
 
@@ -86,4 +91,4 @@ Les utilisateurs sont intégrés aux groupes correspondant
 
 ## 9. Documentation complémentaire
 
-Les captures d'écran des configurations seront ajoutées ulterierement.
+Le 15 décembre 2026, `Get-ADGroup` et `Get-ADGroupMember` ont confirmé les quatre groupes globaux de sécurité, les quatre groupes locaux de domaine de sécurité, leurs imbrications et les neuf comptes listés ci-dessus. Voir [AGDLP](04-AGDLP-Partages.md) et [l'index des preuves](../06-Captures/README.md).
