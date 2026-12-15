@@ -40,11 +40,12 @@ les causes identifiées et les solutions apportées.
 
 | Référence | Incident | Domaine technique | Statut |
 |---|---|---|---|
-| INC-001 | Défaut de connectivité lié au VLAN | Réseau / Hyper-V | Résolu |
-| INC-002 | Problème de résolution DNS et de domaine | Windows / Active Directory | Résolu |
-| INC-003 | Problème de permissions et d'héritage | Windows / NTFS | Résolu |
-| INC-004 | Modification du port SSH non appliquée | Linux / systemd | Résolu |
-| INC-005 | Changement de session Samba sous Windows | Linux / SMB | À approfondir |
+| [INC-001](INC-001-VLAN-Hyper-V.md) | Défaut de connectivité lié au VLAN | Réseau / Hyper-V | Résolu |
+| [INC-002](INC-002-DNS-Active-Directory.md) | Problème de résolution DNS et de domaine | Windows / Active Directory | Résolu |
+| [INC-003](INC-003-Permissions-NTFS.md) | Problème de permissions et d'héritage | Windows / NTFS | Résolu |
+| [INC-004](INC-004-SSH-Systemd.md) | Modification du port SSH non appliquée | Linux / systemd | Résolu |
+| INC-005 | Changement de session Samba sous Windows | Linux / SMB | Reconnexion et refus Bob validés ([Samba](../03-Linux-Server/04-Samba.md)) |
+| [INC-006](INC-006-Synchronisation-NTP.md) | Synchronisation horaire AD | Windows / Hyper-V | NTP rétabli ; SystemLog à approfondir |
 
 ## 5. Méthodologie de résolution
 
@@ -129,9 +130,7 @@ suivante :
 Les incidents présentés sont issus de mes travaux
 pratiques réalisés dans le laboratoire NOVA.
 
-Les captures d'écran et les vérifications complémentaires
-seront intégrées lorsque le laboratoire sera de nouveau
-accessible.
+Les validations des 14 et 15 décembre sont documentées ; voir [l'index des preuves](../06-Captures/README.md) pour la sélection en attente de transfert.
 
 Les incidents non résolus sont identifiés comme tels.
 
