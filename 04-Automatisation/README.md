@@ -191,8 +191,6 @@ sont fictives et exclusivement destinées au laboratoire.
 Le script initial a été développé dans le cadre
 de travaux pratiques sur mon laboratoire NOVA.
 
-La version destinée à GitHub intègre des adaptations
-de sécurité et devra faire l'objet de nouveaux tests
-lorsque le laboratoire sera de nouveau accessible.
+La version destinée à GitHub intègre des adaptations de sécurité : saisie SecureString, création du compte désactivé puis affectation au groupe avant activation, journalisation et contrôle des prérequis. Une relecture statique a été effectuée ; cette version n'a pas encore été exécutée dans le laboratoire. Les comptes issus du CSV existent déjà dans NOVA, donc une simple réexécution ne testerait que la détection des doublons. Prévoir des comptes fictifs de test distincts et vérifier les cas suivants : création réussie, doublon, service inconnu, erreur de groupe, mot de passe non conforme et reprise après création partielle. En cas de création partielle, contrôler manuellement l'état du compte et son groupe avant de relancer : le script ignore les comptes déjà existants. Les journaux sont exclus de Git via .gitignore.
 
 [Retour à la présentation générale du projet NOVA](../README.md)
