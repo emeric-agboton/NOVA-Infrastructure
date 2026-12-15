@@ -109,7 +109,7 @@ Vérification des accès aux ressources en fonction du service d'appartenance de
 
 Documentation réalisée à partir de mes notes de travaux pratiques.
 
-Les captures d'écran et les procédures détaillées seront ajoutées progressivement.
+Les validations des 14 et 15 décembre 2026 et leurs [preuves techniques](../06-Captures/Index-Preuves.md#02-windows-server) sont disponibles. Voir également les [tests de cloisonnement](../06-Captures/Index-Preuves.md#05-depannage).
 
 
 ## Sommaire de la documentation technique
