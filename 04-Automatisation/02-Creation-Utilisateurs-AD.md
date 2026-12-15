@@ -87,7 +87,7 @@ New-ADUser `
     -UserPrincipalName "$($Utilisateur.Login)@nova.local" `
     -Path $OU `
     -AccountPassword $MotDePasse `
-    -Enabled $true `
+    -Enabled $false `
     -ChangePasswordAtLogon $true `
     -ErrorAction Stop
 ```
@@ -117,6 +117,12 @@ Add-ADGroupMember `
     -Identity $Groupe `
     -Members $Utilisateur.Login `
     -ErrorAction Stop
+```
+
+Une fois l'affectation réussie, activer le compte :
+
+```powershell
+Enable-ADAccount -Identity $Utilisateur.Login -ErrorAction Stop
 ```
 
 Les variables $OU et $Groupe sont récupérées
@@ -195,7 +201,7 @@ Get-ADUser -Filter * `
 ## 13. Limites et améliorations possibles
 
 Si la création du compte réussit mais que son ajout
-au groupe échoue, le compte existe malgré l'erreur.
+au groupe échoue, le compte existe malgré l'erreur et reste désactivé si l'affectation échoue avant activation. La reprise nécessite une vérification manuelle.
 
 Une amélioration future consistera à détecter
 et corriger ces créations partielles.

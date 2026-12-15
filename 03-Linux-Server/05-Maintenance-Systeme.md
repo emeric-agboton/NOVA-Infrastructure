@@ -160,8 +160,7 @@ de maintenance et de validation des interventions.
 
 ## 8. Outils complémentaires de surveillance
 
-Les commandes suivantes constituent des pistes
-d'approfondissement pour de futurs travaux pratiques.
+Les commandes free -h, df -h, uptime et uname -r ont été utilisées le 15 décembre 2026. top et lsblk restent des pistes complémentaires.
 
 | Commande | Fonction |
 |---|---|
@@ -174,6 +173,33 @@ d'approfondissement pour de futurs travaux pratiques.
 
 Ces outils permettront de compléter les activités
 de surveillance et de maintenance du serveur.
+
+## Intervention du 15 décembre 2026
+
+| Contrôle | Avant | Après |
+|---|---|---|
+| Noyau | 6.8.0-151-generic | 6.8.0-155-generic |
+| Paquets à mettre à jour | 106 | Aucun listé |
+| Redémarrage | Requis après installation | Non requis |
+| Services en échec | Non relevé | 0 |
+
+Préparation : contrôle de l'espace disque (11 Gio libres sur /, 1,6 Gio sur /boot), de la mémoire, puis simulation APT (106 mises à jour, 7 installations, aucune suppression, 91 mises à jour de sécurité standard LTS).
+
+Sur l'hôte Hyper-V, création et vérification d'un checkpoint standard nommé Avant-Maintenance-2026-12-15. Ce point de retour temporaire ne constitue pas une sauvegarde indépendante.
+
+Installation des mises à jour, vérification de /var/run/reboot-required, redémarrage puis reconnexion SSH.
+
+Contrôles après intervention :
+
+- uname -r, uptime, dpkg --audit (aucune anomalie affichée), apt list --upgradable et systemctl --failed.
+- ssh.service, ssh.socket et smbd.service actifs et activés ; ports TCP 2222, 139 et 445 en écoute.
+- sshd -t et testparm -s : configuration valide.
+- Samba : Alice peut lister Commercial ; Bob reçoit NT_STATUS_ACCESS_DENIED après réinitialisation de son mot de passe Samba.
+- Passerelle, contrôleur de domaine, 8.8.8.8 et google.com : quatre réponses sur quatre pour chaque destination.
+- Résolution DNS interne de srv-dc01.nova.local et synchronisation NTP confirmées.
+- Suppression du checkpoint après validation ; absence de checkpoint confirmée par Get-VMSnapshot et, selon le compte rendu de l'opérateur, dans le gestionnaire Hyper-V.
+
+Aucune restauration du checkpoint n'a été effectuée. L'intervention concerne les mises à jour de la version Ubuntu installée, pas une migration de version majeure.
 
 ## 9. Bonnes pratiques
 
@@ -201,9 +227,8 @@ de surveillance et de maintenance du serveur.
 Documentation établie à partir de mes travaux pratiques
 et de mes notes d'entraînement.
 
-La surveillance des ressources système et du stockage
-fera l'objet de travaux pratiques complémentaires.
+Les ressources ont été contrôlées avant la maintenance du 15 décembre 2026.
 
-Les captures d'écran seront ajoutées progressivement.
+[Preuves de maintenance du 15 décembre](../06-Captures/Index-Preuves.md#06-maintenance-mco).
 
 [Retour à la documentation Linux](./README.md)

@@ -175,8 +175,7 @@ il convient également de vérifier les options :
 - Option 006 : serveurs DNS.
 - Option 015 : nom de domaine DNS.
 
-La configuration exacte des options DHCP
-reste à vérifier dans le laboratoire.
+Les options 006 et 015 ont été confirmées le 14 décembre 2026 : 192.168.20.10 et nova.local.
 
 ### Commandes complémentaires après correction
 
@@ -220,10 +219,9 @@ La correction de la configuration DNS
 a permis de rétablir la communication
 avec le domaine Active Directory.
 
-Les vérifications complémentaires à documenter
-lors de la prochaine session sont les suivantes :
+Résultats des contrôles de décembre 2026 :
 
-| Test | Résultat attendu |
+| Test | Résultat |
 |---|---|
 | Résolution de nova.local | Réussite |
 | Recherche des enregistrements SRV | Réussite |
@@ -271,10 +269,7 @@ et le fonctionnement des services du domaine.
 
 ## 16. Preuves techniques
 
-Les captures de la configuration DNS,
-des commandes de diagnostic et des résultats
-seront ajoutées lorsque le laboratoire
-sera de nouveau accessible.
+Voir [l'index des preuves](../06-Captures/README.md). Le diagnostic horaire distinct du 14 décembre est détaillé dans [INC-006](INC-006-Synchronisation-NTP.md).
 
 ## Documentation associée
 

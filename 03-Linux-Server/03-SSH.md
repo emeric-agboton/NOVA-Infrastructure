@@ -227,6 +227,6 @@ une mesure de sécurisation suffisante.
 Documentation établie à partir de mes travaux pratiques
 et de mes notes d'entraînement.
 
-Les captures d'écran seront ajoutées progressivement.
+Le 15 décembre 2026, ssh.service et ssh.socket étaient actifs et activés ; le port 2222 était en écoute IPv4 et IPv6, sans écoute du port 22 dans le résultat filtré. La configuration effective indiquait PasswordAuthentication yes, PubkeyAuthentication yes et PermitRootLogin without-password (accès root par mot de passe interdit, pas une interdiction totale de connexion root). Les contrôles après maintenance ont confirmé le fonctionnement de SSH. Une authentification exclusivement par clé reste une amélioration possible, non réalisée ici. Voir [l'index des captures](../06-Captures/README.md).
 
 [Retour à la documentation Linux](./README.md)

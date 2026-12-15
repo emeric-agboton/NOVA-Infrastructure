@@ -146,7 +146,6 @@ les différentes couches réseau lors d'un diagnostic.
 Documentation établie à partir de mes travaux
 pratiques et de mes notes d'entraînement.
 
-Les captures des configurations seront ajoutées
-lorsque le laboratoire sera de nouveau accessible.
+Contrôles du 15 décembre 2026 : Ubuntu 24.04.5 LTS, configuration Netplan confirmée par `sudo netplan get`, DNS 192.168.20.10, domaine de recherche nova.local. La passerelle et SRV-DC01 répondent aux tests ICMP ; la résolution du domaine, du contrôleur et de l'enregistrement SRV LDAP (port 389) est validée. Le test initial vers 192.168.20.100 a échoué car la VM cliente était éteinte selon le compte rendu. Une fois rallumée, la connexion TCP 445 depuis le client vers Linux a réussi. Le VLAN 2 des trois VM et de l'adaptateur hôte natexo est confirmé. Voir [l'index des captures](../06-Captures/README.md).
 
 [Retour à la documentation Linux](./README.md)

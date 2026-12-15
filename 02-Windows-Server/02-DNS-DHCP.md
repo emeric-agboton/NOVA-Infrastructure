@@ -91,6 +91,13 @@ En cas de dysfonctionnement réseau :
 Documentation établie à partir de mes notes
 d'entraînement et de mes travaux pratiques.
 
-Les paramètres DNS définitifs, les options DHCP et
-les captures d'écran seront vérifiés et complétés
-lorsque le laboratoire sera de nouveau accessible.
+Contrôles du 14 décembre 2026 : `Get-DhcpServerv4Scope` confirme l'étendue active Etendue1, de 192.168.20.100 à 192.168.20.150. Les options de l'étendue ont été contrôlées :
+
+| Option | Valeur |
+|---|---|
+| 003 Routeur | 192.168.20.254 |
+| 006 Serveurs DNS | 192.168.20.10 |
+| 015 Nom de domaine DNS | nova.local |
+| 051 Durée du bail | 432000 secondes (5 jours) |
+
+Voir [les preuves recensées](../06-Captures/README.md).

@@ -13,7 +13,7 @@
 
 | Paramètre | Valeur |
 |---|---|
-| Nom du poste | CLIENT01 |
+| Nom du poste | CLIENT (VM Hyper-V : CLIENT 01) |
 | Système | Windows |
 | Adresse IPv4 obtenue | 192.168.20.100 |
 | Masque | 255.255.255.0 |
@@ -80,5 +80,6 @@ En cas de problème de connexion au domaine :
 Documentation établie à partir de mes travaux pratiques
 et de mes notes d'entraînement.
 
-Les captures d'écran et les paramètres réseau définitifs
-seront vérifiés lorsque le laboratoire sera de nouveau accessible.
+Le 14 décembre 2026, `Test-ComputerSecureChannel -Verbose` a renvoyé True pour CLIENT. La source horaire affichée à ce moment était VM IC Time Synchronization Provider avec indicateur de dérive 3 (non synchronisé) : le succès du canal sécurisé ne prouve donc pas une synchronisation NTP correcte. Le compte sdiallo a obtenu un TGT Kerberos et des tickets LDAP/HOST émis par SRV-DC01. Les GPO utilisateur et le lecteur S: ont également été vérifiés. Le 15 décembre, l'adresse source 192.168.20.100 a été confirmée lors du test TCP 445 vers Linux.
+
+Voir [l'index des preuves](../06-Captures/README.md).

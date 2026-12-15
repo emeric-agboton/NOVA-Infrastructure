@@ -212,12 +212,22 @@ flowchart TD
 | Vérification du fichier sous Linux | Réussi |
 | Accès local Linux avec Alice | Autorisé |
 | Accès local Linux avec Bob | Refusé |
-| Accès SMB avec Bob depuis Windows | À compléter |
+| Accès SMB avec Bob depuis Windows | Refusé (erreur système 5) |
+| Accès SMB avec Bob via smbclient | Refusé (NT_STATUS_ACCESS_DENIED) |
+| Création, lecture, modification, suppression avec Alice | Réussies depuis Windows et smbclient |
 
 Le refus d'accès local de Bob confirme le bon
 fonctionnement des permissions Linux.
 
-Le test de refus d'accès via SMB reste à réaliser.
+### Validation du 15 décembre 2026
+
+Bob a été ajouté à la base Samba sans être ajouté au groupe commercial. Les tests avec smbclient ont confirmé le refus au niveau du partage. Les erreurs NT_STATUS_LOGON_FAILURE rencontrées lors d'autres essais relèvent de l'authentification, et non de la validation des autorisations ; après réinitialisation du mot de passe Samba, le refus NT_STATUS_ACCESS_DENIED a été obtenu de nouveau après maintenance.
+
+Depuis CLIENT01 (192.168.20.100), le port TCP 445 a répondu. Le lecteur Z: a été connecté temporairement avec `net use Z: \\192.168.20.20\Commercial * /user:alice /persistent:no`. Création, écriture, ajout de contenu, lecture et suppression d'un fichier de test ont réussi. Le contenu a été vérifié côté Linux avant suppression. Après déconnexion de Z:, Bob a reçu l'erreur système 5 ; les erreurs 1326 précédentes ne prouvaient pas le cloisonnement.
+
+La commande Get-SmbConnection a été refusée dans la session Windows utilisée. Le contrôle côté serveur avec `sudo smbstatus` a confirmé Alice, l'adresse du client, le partage Commercial, SMB 3.1.1 et la signature AES-128-GMAC (chiffrement non indiqué).
+
+Samba fonctionne en mode autonome, avec des comptes locaux Samba, et non avec une authentification Active Directory. Le fichier créé depuis Windows avait le propriétaire alice:alice et le mode 0744. L'héritage du groupe commercial et les droits d'écriture entre plusieurs membres restent des pistes d'amélioration.
 
 ## 11. Méthode de diagnostic
 
@@ -275,7 +285,6 @@ sudo journalctl -u smbd -n 20
 Documentation établie à partir de mes travaux pratiques
 et de mes notes d'entraînement.
 
-Les captures d'écran et les tests complémentaires
-seront ajoutés progressivement.
+[Preuves Samba et interopérabilité](../06-Captures/Index-Preuves.md#03-linux-server).
 
 [Retour à la documentation Linux](./README.md)
