@@ -177,6 +177,6 @@ flowchart TD
 Documentation établie à partir de mes travaux pratiques
 et de mes notes d'entraînement.
 
-Les captures d'écran seront ajoutées progressivement.
+Le 15 décembre 2026, les permissions 770 et le propriétaire root:commercial ont été confirmés pour /srv/commercial et /srv/partage-commercial. Alice a listé les deux dossiers et créé un fichier dans /srv/commercial. Bob a reçu Permission denied lors du listage de chaque dossier et de la tentative de création dans /srv/commercial. Les tests ont été exécutés via sudo -u, sous les identités respectives. Voir [l'index des captures](../06-Captures/README.md).
 
 [Retour à la documentation Linux](./README.md)
