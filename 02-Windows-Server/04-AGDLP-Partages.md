@@ -134,4 +134,4 @@ Les ACL finales conservent Administrateurs et Système (contrôle total), le gro
 
 Les 16 tests de listage sont conformes. La création, la lecture, la modification et la suppression de fichiers de test ont été validées pour les quatre comptes dans leur service, dont Sarah via S:. Les huit groupes de sécurité et leur imbrication ont été contrôlés.
 
-Voir [INC-003](../05-Depannage/INC-003-Permissions-NTFS.md) pour le diagnostic. Les captures restent à intégrer. Ces tests portent sur les comptes et fichiers de test, non sur toutes les ressources possibles.
+Voir [INC-003](../05-Depannage/INC-003-Permissions-NTFS.md) pour le diagnostic. Les captures de validation sont disponibles dans [l'index des preuves](../06-Captures/Index-Preuves.md#05-depannage). Ces tests portent sur les comptes et fichiers de test, non sur toutes les ressources possibles.
