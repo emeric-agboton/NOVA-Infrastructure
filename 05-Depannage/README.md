@@ -130,7 +130,7 @@ suivante :
 Les incidents présentés sont issus de mes travaux
 pratiques réalisés dans le laboratoire NOVA.
 
-Les validations des 14 et 15 décembre sont documentées ; voir [l'index des preuves](../06-Captures/README.md) pour la sélection en attente de transfert.
+Les validations des 14 et 15 décembre sont documentées ; voir [l'index des preuves](../06-Captures/README.md) pour les captures publiées.
 
 Les incidents non résolus sont identifiés comme tels.
 
