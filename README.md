@@ -63,4 +63,5 @@ Projet évolutif. Les validations AGDLP, Samba et maintenance Linux des 14–15 
 ## Auteur
 
 Emeric AGBOTON  
-Technicien systèmes et réseaux junior
+Technicien systèmes et réseaux junior  
+Contact professionnel : [emeric.agboton@outlook.fr](mailto:emeric.agboton@outlook.fr)
