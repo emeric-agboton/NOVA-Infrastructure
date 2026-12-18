@@ -46,6 +46,10 @@ Ce projet s'inscrit dans une démarche de consolidation de mes compétences de T
 - Mise en place d'un serveur de fichiers Samba et validation Windows-Linux
 - Diagnostic et correction d'un défaut de cloisonnement NTFS sur quatre services
 - Maintenance préventive Linux : simulation APT, checkpoint Hyper-V, mise à jour du noyau, redémarrage et validation des services
+- Sauvegarde à froid des trois VM, copie externe et comparaison SHA-256 (21/21 fichiers)
+- Test de restauration isolé du serveur Linux
+- Optimisation des ressources Hyper-V et recette fonctionnelle après intervention
+- Mesure des performances de l’hôte et six copies Samba intègres
 
 ## Documentation technique
 
@@ -55,10 +59,11 @@ Ce projet s'inscrit dans une démarche de consolidation de mes compétences de T
 - [04 - Automatisation PowerShell](04-Automatisation/README.md)
 - [05 - Diagnostic et résolution d'incidents](05-Depannage/README.md)
 - [06 - Captures et preuves de réalisation](06-Captures/README.md)
+- [07 - Maintenance, sauvegardes et performances](07-Maintenance-Sauvegardes-Performances/README.md)
 
 ## État du projet
 
-Projet évolutif. Les validations AGDLP, Samba et maintenance Linux des 14–15 décembre 2026 sont documentées ; 47 captures représentatives sont disponibles dans [l'index des preuves](06-Captures/Index-Preuves.md).
+Projet évolutif. Les validations des 14–15 décembre restent documentées. Les interventions des 17–18 décembre complètent le projet : 111,8 Gio sauvegardés, 21/21 fichiers conformes, restauration Linux isolée et six transferts Samba intègres. Voir [l'index des preuves](06-Captures/Index-Preuves.md).
 
 ## Auteur
 

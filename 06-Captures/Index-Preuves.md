@@ -76,6 +76,21 @@ Les captures comportant une erreur de diagnostic ou de saisie sont conservées l
 | [78G-Validation-Reseau-Apres-Maintenance.png](06-Maintenance-MCO/78G-Validation-Reseau-Apres-Maintenance.png) | Connectivité et synchronisation après maintenance |
 | [78H-Suppression-Checkpoint-Apres-Maintenance.png](06-Maintenance-MCO/78H-Suppression-Checkpoint-Apres-Maintenance.png) | Suppression du checkpoint |
 
+## 07 Sauvegardes-Performances (17–18 décembre)
+
+| Capture | Preuve |
+|---|---|
+| [79-Export-VM.webp](07-Sauvegardes-Performances/79-Export-VM.webp) | Exports des VM et tailles. |
+| [80-Copie-Externe.png](07-Sauvegardes-Performances/80-Copie-Externe.png) | Copie Robocopy, zéro échec. |
+| [81-Integrite-SHA256.png](07-Sauvegardes-Performances/81-Integrite-SHA256.png) | 21 empreintes concordantes. |
+| [82-Restauration-Demarrage.webp](07-Sauvegardes-Performances/82-Restauration-Demarrage.webp) | Clonage isolé, disque indépendant, état Running. |
+| [83-Restauration-Services.webp](07-Sauvegardes-Performances/83-Restauration-Services.webp) | SSH et smbd actifs, eth0 DOWN. |
+| [84-Restauration-Journaux.png](07-Sauvegardes-Performances/84-Restauration-Journaux.png) | Délais d’attente réseau et nmbd sur la VM isolée. |
+| [85-DNS-Correction.webp](07-Sauvegardes-Performances/85-DNS-Correction.webp) | Résolution DNS rétablie. |
+| [86-Ports-Bob-Refus.webp](07-Sauvegardes-Performances/86-Ports-Bob-Refus.webp) | TCP 445/2222 accessibles, refus d'accès Bob. |
+| [87-Collecte-Hote.webp](07-Sauvegardes-Performances/87-Collecte-Hote.webp) | Collecte de trois minutes terminée. |
+| [88-Transferts-Client.webp](07-Sauvegardes-Performances/88-Transferts-Client.webp) | Copies 4 à 6 intègres. |
+
 ## Automatisation
 
 Les membres des groupes AD sont visibles dans les preuves Windows, mais aucune capture dédiée à l’exécution de la version GitHub du script PowerShell n’est retenue : cette version reste à tester.

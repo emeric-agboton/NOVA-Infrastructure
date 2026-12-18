@@ -101,3 +101,7 @@ Contrôles du 14 décembre 2026 : `Get-DhcpServerv4Scope` confirme l'étendue ac
 | 051 Durée du bail | 432000 secondes (5 jours) |
 
 Voir [les preuves recensées](../06-Captures/README.md).
+
+### Revalidation du 18 décembre 2026
+
+Étendue, routeur, DNS, suffixe et bail revalidés. L’enregistrement A `srv-lnx01.nova.local` → `192.168.20.20` a été ajouté après constat de son absence ; résolution validée depuis CLIENT 01. Voir [INC-007](../05-Depannage/INC-007-DNS-SRV-LNX01.md).

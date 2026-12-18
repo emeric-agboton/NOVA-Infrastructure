@@ -46,6 +46,7 @@ les causes identifiées et les solutions apportées.
 | [INC-004](INC-004-SSH-Systemd.md) | Modification du port SSH non appliquée | Linux / systemd | Résolu |
 | INC-005 | Changement de session Samba sous Windows | Linux / SMB | Reconnexion et refus Bob validés ([Samba](../03-Linux-Server/04-Samba.md)) |
 | [INC-006](INC-006-Synchronisation-NTP.md) | Synchronisation horaire AD | Windows / Hyper-V | NTP rétabli ; SystemLog à approfondir |
+| [INC-007](INC-007-DNS-SRV-LNX01.md) | Enregistrement DNS du serveur Linux manquant | DNS / interopérabilité | Résolu |
 
 ## 5. Méthodologie de résolution
 
