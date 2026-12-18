@@ -65,4 +65,6 @@ Diagramme réalisé avec Draw.io.
 
 Les trois VM et l'adaptateur de l'hôte `natexo` sont configurés en mode Access, VLAN 2. Un autre adaptateur hôte, distinct de `natexo`, est affiché Untagged. L'adresse du client est attribuée par DHCP et peut évoluer. Les preuves sont recensées dans [l'index des captures](../06-Captures/README.md).
 
+### Optimisation du 17 décembre 2026
 
+Les trois VM sont dimensionnées à 2 vCPU chacune, RAM de démarrage 4/2/4 Gio (DC/Linux/client), maxima 6/4/6 Gio. Sauvegarde préalable et recette détaillées dans [la documentation de maintenance](../07-Maintenance-Sauvegardes-Performances/README.md).
