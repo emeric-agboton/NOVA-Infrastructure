@@ -50,6 +50,8 @@ Ce projet s'inscrit dans une démarche de consolidation de mes compétences de T
 - Test de restauration isolé du serveur Linux
 - Optimisation des ressources Hyper-V et recette fonctionnelle après intervention
 - Mesure des performances de l’hôte et six copies Samba intègres
+- Préparation du serveur Ubuntu SRV-GLPI01, export à froid de quatre VM sur deux disques externes, contrôle SHA-256 (25/25 fichiers) et création d'un kit documentaire USB
+- Libération de 111,60 Gio sur l'hôte après vérification des copies de sauvegarde
 
 ## Documentation technique
 
@@ -64,6 +66,8 @@ Ce projet s'inscrit dans une démarche de consolidation de mes compétences de T
 ## État du projet
 
 Projet évolutif. Les validations des 14–15 décembre restent documentées. Les interventions des 17–18 décembre complètent le projet : 111,8 Gio sauvegardés, 21/21 fichiers conformes, restauration Linux isolée et six transferts Samba intègres. Voir [l'index des preuves](06-Captures/Index-Preuves.md).
+
+Le 19 décembre, une seconde génération de sauvegarde avant GLPI a été exportée et dupliquée (117,993 Gio ; 25/25 fichiers conformes). Les deux générations sont conservées sur deux disques externes. Un kit documentaire USB complète le dispositif. La restauration de cette nouvelle génération reste à tester. Voir le [rapport technique du 19 décembre](07-Maintenance-Sauvegardes-Performances/Rapport-Technique-2026-12-19.md).
 
 ## Auteur
 
